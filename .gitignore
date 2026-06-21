@@ -1,0 +1,16 @@
+simulation
+*.o
+stubs.c
+shaiman_test
+test_log_*.txt
+*.Zone.Identifier
+*.bak
+gui
+*.exe
+*.out
+__pycache__/
+*.pyc
+.claude/
+*~
+.DS_Store
+.claude/
